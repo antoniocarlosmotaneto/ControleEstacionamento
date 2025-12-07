@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ParkControl - Sistema de Estacionamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container brand">
+      <div class="logo">🚘 ParkControl</div>
+      <h1>Controle de Estacionamento</h1>
+    </div>
+  </header>
+
+  <button class="logout" onclick="logout()">Sair</button>
+
+  <div class="container">
+    <main>
+      <section class="card">
+        <h2>Registrar Veículo</h2>
+
+        <form id="parkForm" novalidate>
+          <label>Nome completo *</label>
+          <input id="fullName" type="text" required minlength="3">
+
+          <label>Placa *</label>
+          <input id="plate" type="text" required maxlength="8" placeholder="ABC1234">
+
+          <label>Modelo</label>
+          <input id="model" type="text">
+
+          <button type="submit">Registrar</button>
+        </form>
+      </section>
+
+      <aside class="card">
+        <h2>Veículos Estacionados</h2>
+        <div class="park-list" id="parkList"></div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>ParkControl © Todos os direitos reservados</p>
+    </footer>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

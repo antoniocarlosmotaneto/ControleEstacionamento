@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - ParkControl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-bg">
+
+  <div class="login-box">
+    <div class="logo">🚘 ParkControl</div>
+
+    <h2>Acesso ao Sistema</h2>
+
+    <form id="loginForm">
+      <label for="emailLogin">E-mail</label>
+      <input id="emailLogin" type="email" required placeholder="seuemail@provedor.com">
+
+      <label for="senhaLogin">Senha</label>
+      <div class="password-field">
+        <input id="senhaLogin" type="password" required minlength="4" placeholder="••••••">
+        <span class="toggle-password" onclick="togglePassword()">👁️</span>
+      </div>
+
+      <button type="submit">Entrar</button>
+      <p id="loginError" class="error"></p>
+
+      <p class="register" onclick="window.location.href='register.html'">Criar nova conta</p>
+    </form>
+  </div>
+
+<script src="login.js"></script>
+</body>
+</html>
